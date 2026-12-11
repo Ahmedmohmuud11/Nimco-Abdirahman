@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Letter to Nimco</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #101010;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: Georgia, serif;
+    color: #eee;
+}
+
+.card {
+    width: 100%;
+    max-width: 430px;
+    padding: 40px 28px;
+    background: linear-gradient(145deg, #202020, #151515);
+    border: 1px solid #b99a62;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 15px 50px #000;
+}
+
+.top {
+    color: #c8ad7f;
+    font-size: 11px;
+    letter-spacing: 5px;
+}
+
+.gold-line {
+    width: 65px;
+    height: 1px;
+    background: #c8ad7f;
+    margin: 25px auto;
+}
+
+.symbol {
+    font-size: 35px;
+    color: #d7b982;
+    margin: 15px;
+}
+
+h1 {
+    color: #e0c391;
+    font-size: 32px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #aaa;
+    font-style: italic;
+    font-size: 14px;
+}
+
+.message {
+    color: #ddd;
+    font-size: 16px;
+    line-height: 2;
+    margin-top: 30px;
+}
+
+.name {
+    color: #e0c391;
+    font-size: 22px;
+    margin: 20px 0;
+}
+
+.quote {
+    color: #d4b77f;
+    font-style: italic;
+    line-height: 1.8;
+    margin-top: 20px;
+}
+
+button {
+    margin-top: 30px;
+    padding: 13px 25px;
+    border: 1px solid #c8ad7f;
+    background: transparent;
+    color: #e0c391;
+    font-size: 13px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: #c8ad7f;
+    color: #111;
+}
+
+#hidden {
+    display: none;
+    margin-top: 25px;
+    color: #e0c391;
+    line-height: 2;
+    animation: fade 1s ease;
+}
+
+@keyframes fade {
+    from {opacity: 0; transform: translateY(10px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.footer {
+    margin-top: 35px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #999;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="top">A PERSONAL LETTER</div>
+
+    <div class="gold-line"></div>
+
+    <div class="symbol">♛</div>
+
+    <h1>My Apology</h1>
+
+    <div class="subtitle">Written with sincerity and respect.</div>
+
+    <div class="gold-line"></div>
+
+    <div class="name">Dear Nimco,</div>
+
+    <div class="message">
+        I want to sincerely apologize for
+        the mistake I made.
+
+        <br><br>
+
+        I understand that my actions may
+        have hurt you, and I take
+        responsibility for that.
+
+        <br><br>
+
+        You deserve kindness, patience,
+        understanding and respect.
+        I never want to be the reason
+        behind your tears.
+
+        <br><br>
+
+        I cannot change what happened,
+        but I can learn from it and
+        make a genuine effort to do better.
+
+        <div class="quote">
+            "A sincere apology is not just
+            about words, but about the
+            actions that follow."
+        </div>
+    </div>
+
+    <button onclick="showMessage()">
+        A FINAL NOTE
+    </button>
+
+    <div id="hidden">
+        Nimco, please take care of yourself.
+        Your health and peace matter.
+
+        <br><br>
+
+        May Allah grant you a quick recovery
+        and replace every tear with happiness.
+
+        <br><br>
+
+        I am truly sorry.
+        ❤️
+    </div>
+
+    <div class="gold-line"></div>
+
+    <div class="footer">
+        WITH RESPECT & SINCERITY
+    </div>
+
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("hidden").style.display = "block";
+}
+</script>
+
+</body>
+</html>
